@@ -1,0 +1,1110 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  color: #000;
+  line-height: 1.5;
+  padding-top: 130px; /* Prevent overlap with fixed header */
+}
+
+/* ---------------- HEADER ---------------- */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgb(255, 255, 255);
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+
+
+/* ================= FOOTER ================= */
+
+main {
+  flex: 1; /* pushes footer to the bottom */
+}
+
+
+.footer {
+  background: #000;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  padding-top: 2px;
+  margin-top: auto;
+  margin-top: 20px;
+  
+}
+
+
+/* Middle (main info columns) */
+.footer-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 30px 20px 20px 70px; /* Left 60px, right 30px */
+  flex-wrap: wrap;
+  border-bottom: 1px solid #222;
+  background: #000;
+  gap: 40px;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 150px;
+}
+
+.footer-column h2{
+  font-size: 50px;
+  color: #ddd;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+}
+.footer-column h3 {
+  margin-top: 35px;
+  font-size: 15px;
+  color: #ddd;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.footer-column p,
+.footer-column a {
+  font-size: 13px;
+  color: #ddd;
+  text-decoration: none;
+  line-height: 1.6;
+}
+
+.footer-column a:hover {
+  color: #fff;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 6px;
+}
+
+/* Newsletter input */
+.newsletter {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 10px;
+  gap: 8px;
+}
+
+.newsletter input {
+  width: 220px;
+  padding: 10px 12px;
+  background-color: #000;
+  border: 1px solid #fff;
+  color: #fff;
+  font-size: 13px;
+  outline: none;
+}
+
+.newsletter input::placeholder {
+  color: #ccc;
+}
+
+.newsletter button {
+  background-color: #000;
+  color: #fff;
+  border: 1px solid #fff;
+  padding: 10px 18px;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.newsletter button:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+/* Social icons */
+.socials {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+.socials img {
+  width: 22px;
+  height: 22px;
+  filter: invert(100%);
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.socials img:hover {
+  transform: scale(1.2);
+}
+
+/* LOCATION / CURRENCY / LANGUAGE */
+.dropdown {
+  position: relative;
+  display: block;
+  margin-bottom: 10px; /* space between dropdowns */
+}
+
+.dropbtn {
+  background-color: black;
+  color: white;
+  border: 1px solid #444;
+  cursor: pointer;
+  padding: 8px 12px;
+  width: 180px;
+  text-align: left;
+  font-size: 13px;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #222;
+  min-width: 180px;
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: white;
+  padding: 8px 12px;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #444;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Bottom */
+.footer-bottom {
+  text-align: center;
+  padding: 10px 0;
+  font-size: 13px;
+  border-top: 1px solid #ffffff;
+  background: #000000;
+}
+
+.footer-bottom p {
+  text-align: center;
+  font-weight: 500;
+  color: white;
+}
+
+.footer-bottom strong {
+  color: #ffffff;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .footer-main {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px;
+  }
+
+  .footer-column {
+    width: 100%;
+  }
+}
+
+
+
+
+/* ---------------- NAVBAR/HEADER  ---------------- */
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 7px 30px;
+  width: 100%;
+  background: white;
+  height: auto;
+  position: relative;
+  z-index: 1100;
+}
+
+/* Left Side */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  
+}
+.nav-left img {
+  height: 70px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+.nav-left img:hover {
+  transform: scale(1.2);
+}
+.nav-left ul {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  font-size: 20px;
+  list-style: none;
+}
+.nav-left ul li.logo-text img {
+  height: 75px;
+  margin-left: 20px;
+  cursor: pointer;
+}
+.nav-left ul li a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 600;
+  line-height: 1;
+  font-size: 20px;
+  transition: color 0.3s ease;
+}
+.nav-left ul li a:hover {
+  color: #acacac;
+}
+
+/* Center */
+.nav-center {
+  display: none;
+}
+.nav-center img {
+  height: 110px;
+  object-fit: contain;
+}
+
+/* Right Side */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  z-index: 1500;
+  position: relative;
+  margin-right: 20px;
+}
+.nav-right img {
+  height: 35px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+.nav-right img:hover {
+  transform: scale(1.1);
+}
+.profile-btn {
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  cursor: pointer;
+}
+.profile-btn img {
+  display: block;
+  width: 33px;
+  height: 33px;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: transform 0.2s ease;
+}
+
+
+/* ---------------- SEARCH BAR REDESIGN ---------------- */
+search-form {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 9999px;
+  border: 1px solid #ddd;
+  width: 45px;
+  height: 40px;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.08);
+  position: relative;
+}
+
+.search-bar:hover,
+.search-bar:focus-within {
+  width: 300px;
+  border: 1px solid #aaa;
+  background: #fff;
+}
+
+.search-btn {
+  background: none;
+  border: none;
+  padding: 8px 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+}
+
+.search-btn:hover {
+  transform: scale(1.1);
+}
+
+.search-input {
+  border: none;
+  outline: none;
+  padding: 0 10px;
+  width: 0;
+  opacity: 0;
+  font-size: 14px;
+  flex: 1;
+  transition: width 0.4s ease, opacity 0.3s ease;
+}
+
+.search-bar:hover .search-input,
+.search-bar:focus-within .search-input {
+  width: 100%;
+  opacity: 1;
+}
+
+.go-btn {
+  background: none;
+  border: none;
+  padding: 8px;
+  margin-right: 5px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease, transform 0.2s ease;
+}
+
+.search-bar:hover .go-btn,
+.search-bar:focus-within .go-btn {
+  opacity: 1;
+}
+
+.go-btn:hover {
+  transform: scale(1.1);
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+  color: #333;
+}
+
+
+
+/* ---------------- SHARK 3 IMAGE FOOTER SECTION ---------------- */
+.hero-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 2px;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+.hero-img {
+  flex: 0 0 410px;
+  height: 550px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.4s ease;
+}
+.hero-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease, filter 0.4s ease;
+  cursor: pointer;
+}
+.hero-img:hover  {
+  transform: scale(1.05);
+  filter: brightness(85%);
+}
+
+
+
+/* Shop Button */
+.shop-btn {
+  position: absolute;
+  bottom: 2px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: black;
+  color: white;
+  padding: 18px 50px;
+  border-radius: 5px;
+  font-size: 18px;
+  font-weight: bold;
+  text-decoration: none;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  margin: 0;
+}
+.shop-btn:hover {
+  background: #444;
+  transform: translateX(-50%) scale(1.1);
+}
+.hero-section .hero-img:nth-child(2) {
+  position: relative;
+}
+
+
+
+/* ---------------- SHOES SECTION ---------------- */
+.shoes-section {
+  background: #fff;
+  padding: 40px 0;
+  margin-left: 35px;
+}
+
+/* Layout container */
+.shoes-menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* ---------------- CATEGORY GRID ---------------- */
+.category-grid {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+}
+
+.shoe-item {
+  text-align: center;
+  width: 120px;            
+}
+
+.shoe-item p {
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 18px;
+  color: #000;
+}
+
+.shoe-item a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.shoe-item img {
+  width: 120px;
+  height: 100px;            
+  border: 1px solid #bbb;
+  background-color: #f3f3f3; 
+  object-fit: cover;         
+  object-position: center;  
+  display: block;
+  transition: transform 0.3s ease, filter 0.3s ease;
+  cursor: pointer;
+}
+/* ---------------- SHOES COLLECTION ---------------- */
+.shoes-collection {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  margin-bottom: 30px;
+}
+
+.collection-item {
+  text-align: center;
+}
+
+.collection-item img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.3s ease, filter 0.3s ease;
+  cursor: pointer;
+  padding-left: 20px;
+}
+
+.collection-item:hover img {
+  transform: scale(1.05);
+  filter: brightness(85%);
+}
+
+.collection-item p {
+  margin-top: 5px;
+  font-size: 15px;
+  font-weight: bold;
+  color: #000;
+}
+
+/* ---------------- FOOTER SECTION ---------------- */
+.shoes-footer {
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  width: 100%;
+  height: 305px;
+  overflow: hidden;
+   margin-top: 20px;
+}
+
+.shoes-footer img {
+  width: 33.333%;
+  height: 80%;
+  object-fit: cover;
+  object-position: bottom center;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.shoes-footer img:hover {
+  transform: scale(1.03);
+}
+
+
+  
+
+
+
+
+
+
+/* ---------------- MEN/WOMEN/KID MENU ---------------- */
+.mega-menu {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 10px 100px;
+  gap: 50px;
+  margin-top: 20;
+  margin-left: 0px;
+}
+
+.menu-column {
+  flex: 0 0 auto;
+  margin-right: 30px; 
+  gap: 20px;
+}
+
+.menu-column h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+ 
+}
+.menu-column ul {
+  list-style: none;
+}
+.menu-column ul li {
+  margin-bottom: 6px;
+  
+}
+.menu-column ul li a {
+  text-decoration: none;
+  color: #000;
+  font-size: 18px;
+  transition: color 0.3s ease;
+  margin-right: 40px;
+}
+.menu-column ul li a:hover {
+  color: #444;
+}
+.menu-images {
+  display: flex;
+  gap: 15px;
+  width: 200px;
+  height: 200px;
+  margin-left: 83px; 
+  margin-bottom: 150px;
+}
+
+.menu-img img {
+  width: 200px;
+  height: 200px;
+  object-fit: fill;
+  transition: transform 0.4s ease, filter 0.4s ease;
+  cursor: pointer;
+  margin-bottom: 0px;
+}
+.menu-img img:hover  {
+  transform: scale(1.05);
+  filter: brightness(85%);
+}
+.menu-img p {
+  font-size: 15px;
+  margin-top: 6px;
+  font-weight: bold;
+  color: #000;
+  text-align: center;
+  text-transform: uppercase;
+  margin-top: 1px;
+}
+
+
+/* ---------------- OUTLET MENU ---------------- */
+.outlet-menu {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 30px 100px;
+  gap: 50px;
+  margin-top: 20;
+}
+
+.outlet-column {
+  flex: 0 0 auto;
+  margin-right: 40px; 
+}
+
+.outlet-column h3 {
+  font-size: 14px;
+  margin-bottom: 8px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+ 
+}
+.outlet-column ul {
+  list-style: none;
+  
+}
+.outlet-column ul li {
+  margin-bottom: 6px;
+}
+.outlet-column ul li a {
+  text-decoration: none;
+  color: #000;
+  font-size: 14px;
+  transition: color 0.3s ease;
+  margin-right: 190px;
+}
+.outlet-column ul li a:hover {
+  color: #444;
+}
+.outlet-images {
+  display: flex;
+  gap: 15px;
+  width: 200px;
+  height: 200px;
+  margin-left: 100px; 
+  margin-bottom: 85px;
+}
+
+.outlet-img img {
+  width: 200px;
+  height: 200px;
+  object-fit: fill;
+  transition: transform 0.4s ease, filter 0.4s ease;
+  cursor: pointer;
+  margin-bottom: 0px;
+}
+.outlet-img img:hover  {
+  transform: scale(1.05);
+  filter: brightness(85%);
+}
+.outlet-img p {
+  font-size: 15px;
+  margin-top: 6px;
+  font-weight: bold;
+  color: #000;
+  text-align: center;
+  text-transform: uppercase;
+  margin-top: 1px;
+}
+/* ---------------- SEARCH FORM ---------------- */
+search-form {
+  display: inline-block;
+  font-family: sans-serif;
+}
+.search-bar {
+  display: flex;
+  align-items: center;
+  width: 36px;
+  overflow: hidden;
+  border: none;
+  padding: 0;
+  background: transparent;
+  min-width: 0;
+  transition: width 0.3s ease, background 0.3s ease, border 0.3s ease;
+}
+.search-bar.expanded {
+  width: 250px;
+  border: 1px solid #e5e0e0;
+  border-radius: 9999px;
+  padding: 4px 8px;
+  background: #fff;
+}
+.search-bar input[type="search"] {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 14px;
+  padding: 6px;
+  width: 0;
+  opacity: 0;
+  transition: width 0.3s ease, opacity 0.3s ease;
+}
+.search-bar.expanded input[type="search"] {
+  width: 100%;
+  opacity: 1;
+}
+.search-btn, .reset-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease;
+}
+.reset-btn.hidden {
+  display: none;
+}
+.search-btn:hover svg, .reset-btn:hover svg {
+  transform: scale(1.2);
+}
+.icon {
+  width: 18px;
+  height: 18px;
+  color: #555;
+}
+
+/* ---------------- PROFILE DROPDOWN ---------------- */
+#menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  list-style: none;
+  margin: 40;
+  padding: 40;
+  display: none;
+  flex-direction: column;
+  background: white;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+#menu.show {
+  display: flex;
+}
+#menu li {
+  background: transparent !important;
+  padding: 8px 12px;
+  border: none !important;
+  transition: background 0.2s ease, color 0.2s ease;
+  border-radius: 6px;
+}
+#menu li a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+  display: block;
+  width: 100%;
+}
+#menu li:hover {
+  background: #000;
+  color: #fff;
+}
+
+/* Dropdown animation */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* === Shoe image slideshow on hover === */
+
+/* Keep shoe layout stable */
+.shoe-item img {
+
+  transition: opacity 0.3s ease-in-out;
+}
+
+/* Hover slideshow only — no scaling or movement */
+.shoe-item:hover img {
+  animation: shoeSlide 2s steps(4) infinite;
+  transform: none;      /* make sure it doesn't move */
+  scale: 1;             /* prevent zoom */
+}
+
+/* Keyframes — change every 25% for 4 pictures */
+@keyframes shoeSlide {
+  0%   { content: url('/images/slippers1.png'); }
+  25%  { content: url('/images/slippers2.png'); }
+  50%  { content: url('/images/slippers3.png'); }
+  75%  { content: url('/images/slippers4.png'); }
+  100% { content: url('/images/slippers1.png'); }
+}
+
+/* Now set up per-shoe image sets */
+.shoe-item:nth-child(1):hover img {
+  animation-name: slippersSlide;
+}
+.shoe-item:nth-child(2):hover img {
+  animation-name: sneakersSlide;
+}
+.shoe-item:nth-child(3):hover img {
+  animation-name: bootsSlide;
+}
+.shoe-item:nth-child(4):hover img {
+  animation-name: lowcutSlide;
+}
+.shoe-item:nth-child(5):hover img {
+  animation-name: loafersSlide;
+}
+
+
+/* === Each shoe’s individual frames === */
+@keyframes slippersSlide {
+  0%   { content: url('/images/slippers1.png'); }
+  25%  { content: url('/images/slippers2.png'); }
+  50%  { content: url('/images/slippers3.png'); }
+  75%  { content: url('/images/slippers4.png'); }
+  100% { content: url('/images/slippers1.png'); }
+}
+
+@keyframes sneakersSlide {
+  0%   { content: url('/images/sneakers1.png'); }
+  25%  { content: url('/images/sneakers2.png'); }
+  50%  { content: url('/images/sneakers3.png'); }
+  75%  { content: url('/images/sneakers4.png'); }
+  100% { content: url('/images/sneakers1.png'); }
+}
+
+@keyframes bootsSlide {
+  0%   { content: url('/images/boots1.png'); }
+  25%  { content: url('/images/boots2.png'); }
+  50%  { content: url('/images/boots3.png'); }
+  75%  { content: url('/images/boots4.png'); }
+  100% { content: url('/images/boots1.png'); }
+}
+
+@keyframes lowcutSlide {
+  0%   { content: url('/images/lowcut1.png'); }
+  25%  { content: url('/images/lowcut2.png'); }
+  50%  { content: url('/images/lowcut3.png'); }
+  75%  { content: url('/images/lowcut4.png'); }
+  100% { content: url('/images/lowcut1.png'); }
+}
+
+@keyframes loafersSlide {
+  0%   { content: url('/images/loafers.png'); }
+  25%  { content: url('/images/loafers2.png'); }
+  50%  { content: url('/images/loafers3.png'); }
+  75%  { content: url('/images/loafers4.png'); }
+  100% { content: url('/images/loafers1.png'); }
+}
+
+
+/* --- Slide Menu Base --- */
+#sideMenu {
+  position: fixed;
+  top: 0;
+  right: -18%;
+  width: 18%;
+  height: 100%;
+  background: #0f0f0f;
+  color: #fff;
+  box-shadow: -4px 0 25px rgba(0, 0, 0, 0.5);
+  transition: all 0.4s ease;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 60px;
+  border-left: 2px solid #ff2e2e;
+  backdrop-filter: blur(8px);
+}
+
+/* --- Active State --- */
+#sideMenu.active {
+  right: 0;
+}
+
+/* --- Overlay --- */
+#menuOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 15, 15, 0.6);
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.4s ease;
+  z-index: 900;
+}
+
+#menuOverlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* --- Profile Section --- */
+.profile-section {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.profile-image {
+  width: 95px;
+  height: 95px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ff2e2e;
+  box-shadow: 0 0 12px rgba(255, 46, 46, 0.3);
+}
+
+.welcome-text {
+  font-size: 17px;
+  line-height: 1.4;
+  text-transform: capitalize;
+  color: #fff;
+  font-weight: 600;
+}
+
+.change-btn {
+  background: none;
+  border: none;
+  color: #ff2e2e;
+  font-size: 13px;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 5px;
+  transition: color 0.3s ease;
+}
+
+.change-btn:hover {
+  color: #fff;
+}
+
+/* --- Form Styles --- */
+.profile-form {
+  display: none;
+  width: 100%;
+  max-width: 180px;
+  margin-top: 10px;
+}
+
+.profile-form form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.file-label {
+  display: inline-block;
+  background: #1a1a1a;
+  border: 1px solid #333;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  color: #ccc;
+  width: 100%;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.file-label:hover {
+  background: #ff2e2e;
+  color: #fff;
+}
+
+.upload-btn {
+  background: #ff2e2e;
+  color: #fff;
+  border: none;
+  padding: 6px 14px;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.upload-btn:hover {
+  background: #e91b1b;
+}
+
+.remove-btn {
+  background: #333;
+  color: #fff;
+  border: none;
+  padding: 6px 14px;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 13px;
+  transition: all 0.3s ease;
+}
+
+.remove-btn:hover {
+  background: #ff2e2e;
+}
+
+/* --- Menu Links --- */
+.menu-links {
+  list-style: none;
+  padding: 0;
+  margin: 50px 0;
+  text-align: center;
+  width: 100%;
+}
+
+.menu-links li {
+  margin: 18px 0;
+}
+
+.menu-links a,
+.logout-btn {
+  text-decoration: none;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+
+.menu-links a:hover,
+.logout-btn:hover {
+  color: #ff2e2e;
+}
